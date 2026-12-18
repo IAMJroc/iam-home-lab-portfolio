@@ -1,0 +1,11 @@
+*.log
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+access-review.csv
+access-review-before.csv
+access-review-after.csv
+.DS_Store
+Thumbs.db

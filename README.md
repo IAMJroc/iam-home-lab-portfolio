@@ -2,6 +2,28 @@
 
 Hands-on identity and access management labs by Julius Obasohan using Active Directory Domain Services, PowerShell, Windows Security logs, and Microsoft Entra ID. The Active Directory and Entra ID labs run in separate environments.
 
+## Environment and skills
+
+Personal lab with fictional users. DC01 hosts the `iamlab.test` Active Directory domain. The Microsoft Entra ID test tenant runs separately, with no directory synchronization between the two environments. Tools include Entra ID, Active Directory, PowerShell, Windows Security logs, and simulated ServiceNow-style ticket documentation. The Entra labs support SC-300 study.
+
+## Lab index
+
+| Category | Labs |
+| --- | --- |
+| Identity lifecycle | [CSV onboarding](ad-onboarding-automation.md), [HR-to-Finance transfer](#hr-to-finance-access-transfer) |
+| Access reviews | [Active Directory access review](09-active-directory-access-review/README.md) |
+| Delegation | [Helpdesk password reset](#helpdesk-password-reset-delegation) |
+| Auditing | [Account lifecycle events](#account-lifecycle-auditing), [Entra group removal](#group-membership-removal) |
+| Groups | [Entra nested membership](entra-nested-group-membership.md) |
+| Authentication | [SAML SSO](entra-saml-sso.md), [MFA verification](entra-mfa-verification.md) |
+| Troubleshooting | [Disabled-account sign-in](#disabled-account-sign-in-troubleshooting) |
+
+## Roadmap
+
+Extend the SAML lab with OIDC SSO, practice application provisioning and deprovisioning, test Conditional Access in a suitably licensed tenant, and build an isolated hybrid identity lab.
+
+[Environment and naming guide](docs/environment.md) · [Lab template](templates/lab.md) · [Ticket template](templates/ticket.md)
+
 ## Active Directory
 
 ### HR-to-Finance access transfer
