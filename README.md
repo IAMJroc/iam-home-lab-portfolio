@@ -12,6 +12,7 @@ Personal lab with fictional users. DC01 hosts the `iamlab.test` Active Directory
 | --- | --- |
 | Identity lifecycle | [CSV onboarding](ad-onboarding-automation.md), [HR-to-Finance transfer](#hr-to-finance-access-transfer) |
 | Access reviews | [Active Directory access review](09-active-directory-access-review/README.md) |
+| Identity lifecycle and SSO | [Identity Lifecycle and Access Governance Lab](10-identity-lifecycle-governance/README.md) |
 | Delegation | [Helpdesk password reset](#helpdesk-password-reset-delegation) |
 | Auditing | [Account lifecycle events](#account-lifecycle-auditing), [Entra group removal](#group-membership-removal) |
 | Groups | [Entra nested membership](entra-nested-group-membership.md) |
